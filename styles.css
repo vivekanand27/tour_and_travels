@@ -107,6 +107,11 @@ main {
   width: 100%;
   max-width: 360px;
   justify-self: end;
+  border-radius: 16px;
+  border: 2px solid var(--stroke);
+  object-fit: cover;
+  aspect-ratio: 4 / 3;
+  background: #eaf7ff;
 }
 
 .tag {
