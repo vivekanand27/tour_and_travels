@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" role="img" aria-label="Cartoon traveler">
+  <rect width="360" height="320" rx="24" fill="#d8f6ff"/>
+  <circle cx="188" cy="78" r="34" fill="#ffd4b1" stroke="#12325c" stroke-width="4"/>
+  <path d="M154 72c16-30 58-30 74 0" fill="#163961"/>
+  <circle cx="176" cy="80" r="3.8" fill="#12325c"/>
+  <circle cx="202" cy="80" r="3.8" fill="#12325c"/>
+  <path d="M176 96c9 8 18 8 27 0" stroke="#12325c" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <rect x="136" y="120" width="106" height="86" rx="18" fill="#00a3a3" stroke="#12325c" stroke-width="4"/>
+  <rect x="150" y="136" width="78" height="54" rx="10" fill="#bff8ef"/>
+  <rect x="108" y="134" width="26" height="62" rx="12" fill="#ffd4b1" stroke="#12325c" stroke-width="4"/>
+  <rect x="246" y="134" width="26" height="62" rx="12" fill="#ffd4b1" stroke="#12325c" stroke-width="4"/>
+  <rect x="148" y="204" width="36" height="84" rx="14" fill="#12325c"/>
+  <rect x="194" y="204" width="36" height="84" rx="14" fill="#12325c"/>
+  <rect x="88" y="188" width="44" height="84" rx="10" fill="#37d4c0" stroke="#12325c" stroke-width="4"/>
+  <rect x="96" y="200" width="28" height="44" rx="6" fill="#f4fffe"/>
+  <path d="M96 186c0-16 28-16 28 0" fill="none" stroke="#12325c" stroke-width="4"/>
+</svg>

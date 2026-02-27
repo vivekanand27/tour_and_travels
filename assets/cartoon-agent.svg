@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-label="Cartoon booking assistant">
+  <rect width="360" height="280" rx="24" fill="#e9f4ff"/>
+  <circle cx="98" cy="92" r="30" fill="#ffd4b1" stroke="#12325c" stroke-width="4"/>
+  <path d="M70 88c4-26 54-26 58 0" fill="#163961"/>
+  <circle cx="88" cy="94" r="3.6" fill="#12325c"/>
+  <circle cx="108" cy="94" r="3.6" fill="#12325c"/>
+  <path d="M88 108c7 6 14 6 21 0" stroke="#12325c" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <rect x="66" y="122" width="64" height="90" rx="16" fill="#00a3a3" stroke="#12325c" stroke-width="4"/>
+  <rect x="56" y="168" width="16" height="48" rx="8" fill="#ffd4b1" stroke="#12325c" stroke-width="4"/>
+  <rect x="126" y="168" width="16" height="48" rx="8" fill="#ffd4b1" stroke="#12325c" stroke-width="4"/>
+  <rect x="72" y="212" width="22" height="54" rx="10" fill="#12325c"/>
+  <rect x="100" y="212" width="22" height="54" rx="10" fill="#12325c"/>
+  <rect x="170" y="58" width="154" height="112" rx="14" fill="#ffffff" stroke="#12325c" stroke-width="4"/>
+  <rect x="184" y="80" width="128" height="10" rx="4" fill="#77ddcf"/>
+  <rect x="184" y="98" width="102" height="10" rx="4" fill="#b6e8ff"/>
+  <rect x="184" y="116" width="114" height="10" rx="4" fill="#b6e8ff"/>
+  <circle cx="298" cy="208" r="46" fill="#37d4c0" stroke="#12325c" stroke-width="4"/>
+  <path d="M271 208h54M298 181v54" stroke="#12325c" stroke-width="6" stroke-linecap="round"/>
+</svg>
